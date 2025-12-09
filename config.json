@@ -1,0 +1,41 @@
+{
+  "default_query_text": ["проектн", "проектиров", "разработка", "дизайн"],
+  "telegram": {
+    "token": "8590358454:AAH1EDF1ChUUg9b1UJlTtPPkmsYkg5rVqSg",
+    "chat_id": "-5023152685",
+    "enabled": true
+  },
+  "llm_filter": {
+    "enabled": true,
+    "api_key": "MmQ2MWUyYzMtZGUzMC00YzhjLWJiNzgtYzA4MzdlMzY5Y2E5.8d396f90a4e630f2bb6fd73bbfbe9f49",
+    "base_url": "https://foundation-models.api.cloud.ru/v1",
+    "model": "t-tech/T-lite-it-1.0",
+    "max_tokens": 10,
+    "temperature": 0.1,
+    "timeout": 120,
+    "max_retries": 2,
+    "retry_delay": 2
+  },
+  "zakupki_lenreg": {
+    "base_url": "https://zakupki.lenreg.ru",
+    "search_url": "/Search/NewRequests",
+    "default_params": {
+      "Page": "1",
+      "Take": "20",
+      "Field": "LastChange",
+      "Direction": "Desc",
+      "Urgent": "False",
+      "OnlyProposalRequests": "False",
+      "OnlyRequests": "False",
+      "OnlyArchive": "False",
+      "OfferSubmissionIsActive": "True"
+    }
+  },
+  "estore_gz_spb": {
+    "base_url": "https://estore.gz-spb.ru",
+    "search_url": "/electronicshop/catalog/procedure/index/",
+    "default_params": {
+      "query": ""
+    }
+  }
+}
